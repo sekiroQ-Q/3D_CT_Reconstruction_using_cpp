@@ -1,0 +1,10 @@
+# Build folders
+/build/
+
+# VSCode settings
+.vscode/
+.settings/
+.lightning_studio/
+# Mac / Windows system files
+.DS_Store
+Thumbs.db
