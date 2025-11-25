@@ -225,6 +225,7 @@ int main() {
         int iw, ih;
         readTIFF(files[i], img, iw, ih);
         for (int col = 0; col < w; col++) {
+            // taking middle row for reconstruction
             float val = img[(h/2) * w + col];
             if (max_val > 10.0f) {
                 float norm = val / max_val;
@@ -247,4 +248,5 @@ int main() {
     std::cout << "Saved to " << OUTPUT_FOLDER << "/fan_beam_sart.tif" << std::endl;
 
     return 0;
+
 }
